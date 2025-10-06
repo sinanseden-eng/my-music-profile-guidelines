@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Profile Creation - Unit 1 Final Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .music-note {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .section-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .checklist-item {
+            transition: all 0.3s ease;
+        }
+        
+        .checklist-item:hover {
+            background-color: #f0f9ff;
+            transform: translateX(5px);
+        }
+        
+        .progress-bar {
+            width: 0%;
+            transition: width 0.5s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center items-center mb-4">
+                <span class="text-6xl music-note mr-4">🎵</span>
+                <h1 class="text-4xl md:text-5xl font-bold">Music Profile Creation</h1>
+                <span class="text-6xl music-note ml-4">🎶</span>
+            </div>
+            <p class="text-xl opacity-90 max-w-2xl mx-auto">Unit 1 Final Project - Express your musical identity and showcase your language skills</p>
+            <div class="mt-6 inline-block bg-yellow-400 text-purple-800 px-4 py-2 rounded-full font-semibold">
+                📝 Graded Classwork
+            </div>
+        </div>
+    </header>
+
+    <!-- Objective Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">🎯 Project Objective</h2>
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-lg">
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        Create a personal "Music Profile" that explores and explains how music shapes your life, tastes, and feelings. 
+                        This is your chance to use the vocabulary and language structures we've learned while sharing your unique musical journey.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Requirements -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">📋 Project Requirements</h2>
+            <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">
+                Your profile must be a mix of writing and visuals in good balance on these four sections:
+            </p>
+            
+            <div class="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+                <!-- Section 1 -->
+                <div class="section-card bg-white rounded-lg shadow-lg p-6 border-t-4 border-red-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-3xl mr-3">🎧</span>
+                        <h3 class="text-xl font-bold text-gray-800">1. Introduction: The Soundtrack to My Life</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Briefly introduce your overall relationship with music. How important is it to you? 
+                        How do you use it in your daily life?
+                    </p>
+                </div>
+
+                <!-- Section 2 -->
+                <div class="section-card bg-white rounded-lg shadow-lg p-6 border-t-4 border-green-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-3xl mr-3">🎸</span>
+                        <h3 class="text-xl font-bold text-gray-800">2. My Go-To Genres</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Discuss the music genres you enjoy most and those you don't like. Use specific vocabulary 
+                        to explain what you like or dislike (tempo, beat, lyrics, etc.).
+                    </p>
+                </div>
+
+                <!-- Section 3 -->
+                <div class="section-card bg-white rounded-lg shadow-lg p-6 border-t-4 border-purple-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-3xl mr-3">📱</span>
+                        <h3 class="text-xl font-bold text-gray-800">3. Playlists for My Life</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Describe at least two different "playlists" for specific situations or moods 
+                        (studying, working out, relaxing, etc.). Explain your music choices.
+                    </p>
+                </div>
+
+                <!-- Section 4 -->
+                <div class="section-card bg-white rounded-lg shadow-lg p-6 border-t-4 border-orange-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-3xl mr-3">💝</span>
+                        <h3 class="text-xl font-bold text-gray-800">4. A Song That Shaped Me</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Choose one specific song important to you. Describe what the song is about (melody, lyrics) 
+                        and explain its personal meaning or memories it holds for you.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Language Checklist -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">✅ Language Checklist</h2>
+            <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">
+                To show your understanding of the unit, you must include the following in your writing:
+            </p>
+
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+                <!-- Key Phrases -->
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-100 rounded-lg p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                        <span class="text-2xl mr-2">💬</span>
+                        Key Phrases (Use all three at least once)
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="checklist-item bg-white rounded-lg p-3 border-l-4 border-blue-500">
+                            <span class="font-semibold text-blue-700">"I'm (not) into..."</span>
+                        </div>
+                        <div class="checklist-item bg-white rounded-lg p-3 border-l-4 border-blue-500">
+                            <span class="font-semibold text-blue-700">"It makes me feel..."</span>
+                        </div>
+                        <div class="checklist-item bg-white rounded-lg p-3 border-l-4 border-blue-500">
+                            <span class="font-semibold text-blue-700">"My taste in music is..."</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vocabulary -->
+                <div class="bg-gradient-to-br from-green-50 to-emerald-100 rounded-lg p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                        <span class="text-2xl mr-2">📚</span>
+                        Unit Vocabulary (Use at least 10 words)
+                    </h3>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold text-green-700 mb-2">Music Words:</h4>
+                            <p class="text-xs text-gray-600">`beat`, `genre`, `hit`, `lyric`, `melody`, `pitch`, `playlist`, `rhythm`, `soundtrack`, `tempo`, `track`</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-green-700 mb-2">Abstract Nouns (Feeling Words):</h4>
+                            <p class="text-xs text-gray-600">`happiness`, `excitement`, `inspiration`, `sadness`, `creativity`, `beauty`, `truth`, `love`, `wonder`</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-green-700 mb-2">Adjectives to Persuade & Describe:</h4>
+                            <p class="text-xs text-gray-600">`impressive`, `memorable`, `stunning`, `soothing`, `relaxing`, `upbeat`, `energizing`, `stimulating`, `addictive`, `tedious`</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-green-700 mb-2">Adverbs to Emphasize:</h4>
+                            <p class="text-xs text-gray-600">`truly`, `incredibly`, `especially`, `dramatically`, `gradually`, `steadily`</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Tracker -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">📊 Track Your Progress</h2>
+            <div class="max-w-2xl mx-auto">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="mb-4">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-sm font-medium text-gray-700">Project Completion</span>
+                            <span class="text-sm font-medium text-gray-700" id="progress-text">0%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="progress-bar bg-gradient-to-r from-blue-500 to-purple-600 h-3 rounded-full" id="progress-bar"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-3">
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" class="progress-checkbox mr-3 w-5 h-5 text-blue-600 rounded">
+                            <span class="text-gray-700">Section 1: Introduction completed</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" class="progress-checkbox mr-3 w-5 h-5 text-blue-600 rounded">
+                            <span class="text-gray-700">Section 2: Go-To Genres completed</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" class="progress-checkbox mr-3 w-5 h-5 text-blue-600 rounded">
+                            <span class="text-gray-700">Section 3: Playlists completed</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" class="progress-checkbox mr-3 w-5 h-5 text-blue-600 rounded">
+                            <span class="text-gray-700">Section 4: Special Song completed</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" class="progress-checkbox mr-3 w-5 h-5 text-blue-600 rounded">
+                            <span class="text-gray-700">All key phrases included</span>
+                        </label>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" class="progress-checkbox mr-3 w-5 h-5 text-blue-600 rounded">
+                            <span class="text-gray-700">At least 10 vocabulary words used</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">💡 Writing Tips</h2>
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-6">
+                <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-6">
+                    <h3 class="font-bold text-yellow-800 mb-3 flex items-center">
+                        <span class="text-xl mr-2">✨</span>
+                        Make It Personal
+                    </h3>
+                    <p class="text-yellow-700">Share real experiences and genuine feelings about music. Your authentic voice will make your profile more engaging and meaningful.</p>
+                </div>
+                
+                <div class="bg-green-50 border border-green-200 rounded-lg p-6">
+                    <h3 class="font-bold text-green-800 mb-3 flex items-center">
+                        <span class="text-xl mr-2">🎯</span>
+                        Use Specific Examples
+                    </h3>
+                    <p class="text-green-700">Don't just say "I like rock music." Explain what you like about the guitar riffs, the energy, or how it makes you feel.</p>
+                </div>
+                
+                <div class="bg-purple-50 border border-purple-200 rounded-lg p-6">
+                    <h3 class="font-bold text-purple-800 mb-3 flex items-center">
+                        <span class="text-xl mr-2">📝</span>
+                        Show, Don't Tell
+                    </h3>
+                    <p class="text-purple-700">Instead of "Music is important to me," try "Every morning, the first thing I do is put on my headphones and let the rhythm wake up my soul."</p>
+                </div>
+                
+                <div class="bg-blue-50 border border-blue-200 rounded-lg p-6">
+                    <h3 class="font-bold text-blue-800 mb-3 flex items-center">
+                        <span class="text-xl mr-2">🔄</span>
+                        Review and Revise
+                    </h3>
+                    <p class="text-blue-700">Check that you've included all required phrases and vocabulary. Read your profile aloud to make sure it flows naturally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center items-center mb-4">
+                <span class="text-2xl mr-2">🎼</span>
+                <p class="text-lg">Ready to create your Music Profile?</p>
+                <span class="text-2xl ml-2">🎤</span>
+            </div>
+            <p class="opacity-75">Express yourself, use your vocabulary, and let your musical personality shine!</p>
+        </div>
+    </footer>
+
+    <script>
+        // Progress tracker functionality
+        const checkboxes = document.querySelectorAll('.progress-checkbox');
+        const progressBar = document.getElementById('progress-bar');
+        const progressText = document.getElementById('progress-text');
+
+        function updateProgress() {
+            const checkedBoxes = document.querySelectorAll('.progress-checkbox:checked').length;
+            const totalBoxes = checkboxes.length;
+            const percentage = Math.round((checkedBoxes / totalBoxes) * 100);
+            
+            progressBar.style.width = percentage + '%';
+            progressText.textContent = percentage + '%';
+            
+            // Add celebration effect when completed
+            if (percentage === 100) {
+                progressBar.style.background = 'linear-gradient(90deg, #10b981, #059669)';
+                setTimeout(() => {
+                    alert('🎉 Congratulations! You\'ve completed all sections of your Music Profile project!');
+                }, 500);
+            }
+        }
+
+        checkboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', updateProgress);
+        });
+
+        // Smooth scrolling for better UX
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
